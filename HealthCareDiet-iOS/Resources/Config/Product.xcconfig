@@ -1,0 +1,11 @@
+//
+//  Product.xcconfig
+//  HealthCareDiet_iOS
+//
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+BASE_URL = http:/$()/14.47.160.163
+PORT = 40000
+API_VERSION = v1
+ENVIROMENT = Product

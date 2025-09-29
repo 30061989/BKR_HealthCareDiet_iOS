@@ -1,0 +1,56 @@
+/* 
+  Localizable.strings
+  HealthCareDiet
+
+  Created by brycen on 4/8/25.
+  
+*/
+"welcome" = "歡迎";
+"hello" = "您好";
+"signIn" = "登入";
+"email" = "電子郵件";
+"password" = "密碼";
+"welcomeBack" = "歡迎回來";
+"enterPasswrd" = "請輸入您的密碼";
+"enterUserName" = "請輸入您的用戶名";
+"pleaseValidPasswrd" = "密碼至少需要8位字符";
+"pleaseEnterUserNameAndPassword" = "請輸入用戶名和密碼";
+"loginSuccessful" = "登入成功！";
+"loginFailed" = "登入失敗！";
+"userName" = "用戶名";
+"enjoyDeliciousMeal" = "和Hoonid一起享用美味的一餐";
+"enterID" = "输入ID";
+"enterPassword" = "输入密码";
+"autoLogin" = "自动登录";
+"rememberID" = "记住ID";
+"logIn" = "登录";
+"findId" = "查找ID";
+"findPassword" = "查找密码";
+"signUp" = "注册";
+"easyLogin" = "简单登录";
+"pleaseConfirmIDOrPassword" = "请检查您的ID或密码。";
+"ok" = "查看";
+"loginSuccessful" = "登录成功！";
+"invalidURL" = "无效的URL";
+"failedDecodeResponse" = "响应解码失败";
+"failedEncodeResponse" = "请求编码失败";
+"serverError" = "服务器错误";
+"noInternetConnection" = "无网络连接";
+"requestTimeOut" = "请求超时";
+"unauthorizedAccess" = "未经授权的访问";
+"accessForbidden" = "访问被禁止";
+"resourceNotFound" = "资源未找到";
+"error" = "错误";
+"success" = "成功";
+"failed" = "失敗";
+"internalServerError" = "內部伺服器錯誤";
+"logoutSuccess" = "登出成功！";
+"logOut" = "登出";
+"profile" = "個人檔案";
+"cancel" = "取消";
+"areYouSureToLogout" = "確定要登出嗎？";
+"welcomeToHealthCareDiet" = "欢迎使用 HealthCareDiet 应用程序";
+"home" = "首頁";
+"characters" = "字符";
+"timeOfOperation" = "操作时间";
+"selectUsageTime" = "选择使用时间";

@@ -1,0 +1,56 @@
+/* 
+  Localizable.strings
+  HealthCareDiet
+
+  Created by brycen on 4/8/25.
+  
+*/
+"welcome" = "Welcome";
+"hello" = "Hello";
+"signIn" = "Sign In";
+"email" = "Email";
+"password" = "Password";
+"welcomeBack" = "Welcome Back";
+"enterPasswrd" = "Enter your password";
+"enterUserName" = "Enter your username";
+"pleaseValidPasswrd" = "Password must be at least 8 characters";
+"pleaseEnterUserNameAndPassword" = "Please enter your username and password";
+"loginSuccessful" = "Login successful!";
+"loginFailed" = "Login failed!";
+"userName" = "UserName";
+"enjoyDeliciousMeal" = "Enjoy a delicious meal\nwith Hoonid";
+"enterID" = "Enter ID";
+"enterPassword" = "Enter Password";
+"autoLogin" = "Automatic login";
+"rememberID" = "Remember ID";
+"logIn" = "Log In";
+"findId" = "Find ID";
+"findPassword" = "Find Password";
+"signUp" = "Sign Up";
+"easyLogin" = "Easy Login";
+"pleaseConfirmIDOrPassword" = "Please confirm your ID or password.";
+"ok" = "OK";
+"loginSuccessful" = "Login successful!";
+"invalidURL" = "Invalid URL";
+"failedDecodeResponse" = "Failed to decode response";
+"failedEncodeResponse" = "Failed to encode request";
+"serverError" = "Server error";
+"noInternetConnection" = "No internet connection";
+"requestTimeOut" = "Request timeout";
+"unauthorizedAccess" = "Unauthorized access";
+"accessForbidden" = "Access forbidden";
+"resourceNotFound" = "Resource not found";
+"error" = "Error";
+"success" = "Success";
+"failed" = "Failed";
+"internalServerError" = "Internal Server Error";
+"logoutSuccess" = "Logout successful!";
+"logOut" = "Logout";
+"profile" = "Profile";
+"cancel" = "Cancel";
+"areYouSureToLogout" = "Are you sure to logout?";
+"welcomeToHealthCareDiet" = "Welcome to the HealthCareDiet app";
+"home" = "Home";
+"characters" = "Characters";
+"timeOfOperation" = "Time of Operation";
+"selectUsageTime" = "Select usage time";

@@ -1,0 +1,29 @@
+disabled_rules:
+  - trailing_whitespace
+  - nesting
+
+opt_in_rules:
+  - empty_count
+  - explicit_init
+  - redundant_nil_coalescing
+  - vertical_whitespace_closing_braces
+
+excluded:
+  - Pods
+  - HealthCareDiet-iOS/Generated 
+  - .build
+
+
+line_length: 500
+
+identifier_name:
+  min_length: 2 
+  max_length: 60
+
+type_name:
+  min_length: 3
+  max_length: 60
+
+file_length:
+  warning: 500 
+  error: 800   

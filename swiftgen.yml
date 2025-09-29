@@ -1,0 +1,26 @@
+strings:
+  inputs:
+    - HealthCareDiet-iOS/Resources/en.lproj/Localizable.strings
+  outputs:
+    - templateName: structured-swift5
+      output: HealthCareDiet-iOS/Generated/Strings.swift
+      params:
+        lookupFunction: TranslationService.shared.lookupTranslation(forKey:inTable:fallback:)
+        publicAccess: true
+        enumName: Localizable
+
+xcassets:
+  inputs:
+    - HealthCareDiet-iOS/Resources/Assets.xcassets
+  outputs:
+    - templateName: swift5
+      params:
+        forceProvidesNamespaces: true 
+      output: HealthCareDiet-iOS/Generated/Assets.swift
+
+fonts:
+  inputs:
+    - HealthCareDiet-iOS/Resources/Fonts
+  outputs:
+    - templateName: swift5
+      output: HealthCareDiet-iOS/Generated/Fonts.swift
