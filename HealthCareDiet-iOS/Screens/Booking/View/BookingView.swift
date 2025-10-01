@@ -12,7 +12,8 @@ struct BookingView: View {
     @State var showCalendar: Bool = false
     @State var showTimePicker: Bool = false
     @State var showBookingSeat: Bool = false
-    
+    @State var showMenu: Bool = false
+    @State private var selectedCart: [CartItem] = []
     @State var selectedDate: Date?
     @State var selectedTime: Date?
     
@@ -28,6 +29,12 @@ struct BookingView: View {
                 showBookingSeat = true
             }, label: {
                 Text("Select seat")
+            })
+            
+            Button(action: {
+                showMenu = true
+            }, label: {
+                Text("Select menu")
             })
         }
         .sheet(isPresented: $showCalendar) {
@@ -50,6 +57,14 @@ struct BookingView: View {
         .fullScreenCover(isPresented: $showBookingSeat) {
             BookingSeatView(onClose: {
                 showBookingSeat = false
+            })
+            .presentationDetents([.large])
+        }
+        .fullScreenCover(isPresented: $showMenu) {
+            MenuView(onClose: {
+                showMenu = false
+            }, onOrder: { cart in
+                selectedCart = cart
             })
             .presentationDetents([.large])
         }

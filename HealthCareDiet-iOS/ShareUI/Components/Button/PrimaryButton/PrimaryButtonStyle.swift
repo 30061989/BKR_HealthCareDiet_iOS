@@ -92,7 +92,7 @@ enum PrimaryButtonType {
     case primaryLine
     case secondaryLine
     case secondaryFill
-    
+    case thirdFill
     var backgroundColor: Color {
         switch self {
         case .primaryFill:
@@ -103,6 +103,8 @@ enum PrimaryButtonType {
             return Asset.Colors.colorFFFFFF.swiftUIColor
         case .secondaryFill:
             return Asset.Colors.colorFADFAA.swiftUIColor
+        case .thirdFill:
+            return Asset.Colors.colorC5C4C4.swiftUIColor
         }
     }
     
@@ -116,6 +118,8 @@ enum PrimaryButtonType {
             return Asset.Colors.colorD3D6DE.swiftUIColor
         case .secondaryFill:
             return Asset.Colors.colorE6A015.swiftUIColor
+        case .thirdFill:
+            return Asset.Colors.colorC5C4C4.swiftUIColor
         }
     }
     
@@ -128,6 +132,8 @@ enum PrimaryButtonType {
         case .secondaryLine:
             return Asset.Colors.colorF7F7F7.swiftUIColor
         case .secondaryFill:
+            return Asset.Colors.colorD0D0D0.swiftUIColor
+        case .thirdFill:
             return Asset.Colors.colorD0D0D0.swiftUIColor
         }
     }
@@ -142,6 +148,8 @@ enum PrimaryButtonType {
             return Asset.Colors.color37383B.swiftUIColor
         case .secondaryFill:
             return Asset.Colors.color37383B.swiftUIColor
+        case .thirdFill:
+            return Asset.Colors.color101116.swiftUIColor
         }
     }
     
@@ -154,6 +162,8 @@ enum PrimaryButtonType {
         case .secondaryLine:
             return Asset.Colors.color37383B.swiftUIColor
         case .secondaryFill:
+            return Asset.Colors.color37383B.swiftUIColor
+        case .thirdFill:
             return Asset.Colors.color37383B.swiftUIColor
         }
     }
@@ -168,6 +178,8 @@ enum PrimaryButtonType {
             return Asset.Colors.color8E8E8E.swiftUIColor
         case .secondaryFill:
             return Asset.Colors.color6D6E71.swiftUIColor
+        case .thirdFill:
+            return .clear
         }
     }
     
@@ -180,6 +192,8 @@ enum PrimaryButtonType {
         case .secondaryLine:
             return Asset.Colors.color343434.swiftUIColor
         case .secondaryFill:
+            return .clear
+        case .thirdFill:
             return .clear
         }
     }
@@ -194,6 +208,8 @@ enum PrimaryButtonType {
             return Asset.Colors.colorC5C4C4.swiftUIColor
         case .secondaryFill:
             return .clear
+        case .thirdFill:
+            return .clear
         }
     }
     
@@ -206,6 +222,8 @@ enum PrimaryButtonType {
         case .secondaryLine:
             return Asset.Colors.colorEAEAEA.swiftUIColor
         case .secondaryFill:
+            return .clear
+        case .thirdFill:
             return .clear
         }
     }
@@ -220,7 +238,7 @@ enum PrimaryButtonType {
             
         case .primaryLine,
                 .secondaryLine,
-                .secondaryFill:
+                .secondaryFill, .thirdFill:
             return FontFamily.Pretendard.semiBold.swiftUIFont(size: 14.0)
         }
     }
@@ -234,6 +252,8 @@ enum PrimaryButtonType {
         case .secondaryLine:
             return CommonLoadingType.black
         case .secondaryFill:
+            return CommonLoadingType.white
+        case .thirdFill:
             return CommonLoadingType.white
         }
     }
