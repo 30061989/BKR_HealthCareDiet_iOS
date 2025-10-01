@@ -24,4 +24,37 @@ extension Calendar {
         let components = dateComponents([.year], from: date)
         return self.date(from: components) ?? date
     }
+    
+    func isDate(_ date1: Date, greaterThan date2: Date, by components: Set<Calendar.Component>) -> Bool {
+        
+        let components1 = self.dateComponents(components, from: date1)
+        let components2 = self.dateComponents(components, from: date2)
+        
+        guard let normalizedDate1 = self.date(from: components1),
+              let normalizedDate2 = self.date(from: components2) else {
+            return false
+        }
+        
+        return normalizedDate1 > normalizedDate2
+    }
+    
+    func isDate(_ date1: Date, lessThan date2: Date, by components: Set<Calendar.Component>) -> Bool {
+        let components1 = self.dateComponents(components, from: date1)
+        let components2 = self.dateComponents(components, from: date2)
+        
+        guard let normalizedDate1 = self.date(from: components1),
+              let normalizedDate2 = self.date(from: components2) else {
+            return false
+        }
+        
+        return normalizedDate1 < normalizedDate2
+    }
+    
+    func isLaterDay(_ date1: Date, than date2: Date) -> Bool {
+        return isDate(date1, greaterThan: date2, by: [.year, .month, .day])
+    }
+    
+    func isEarlierDay(_ date1: Date, than date2: Date) -> Bool {
+        return isDate(date1, lessThan: date2, by: [.year, .month, .day])
+    }
 }

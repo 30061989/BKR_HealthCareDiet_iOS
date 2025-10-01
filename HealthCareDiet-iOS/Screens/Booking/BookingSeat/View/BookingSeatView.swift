@@ -16,11 +16,11 @@ enum TableStatus: Int, CaseIterable {
     var name: String {
         switch self {
         case .reserved:
-            return "Reserved"
+            return Localizable.reserved
         case .available:
-            return "Available"
+            return Localizable.available
         case .selected:
-            return "Selected"
+            return Localizable.selected
         }
     }
     
@@ -62,6 +62,7 @@ struct BookingSeatView: View {
     
     @StateObject var viewModel = BookingSeatViewModel()
     
+    var onBookingSeat: (TableModel) -> Void
     var onClose: () -> Void
     
     let columns = [
@@ -74,26 +75,25 @@ struct BookingSeatView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             noteView
-                .padding(11)
+                .padding(.vertical, 24)
             tabView
-                .padding(11)
+                .padding(.bottom, 32)
             ScrollView(showsIndicators: false) {
                 LazyVGrid(columns: columns, spacing: 11) {
                     ForEach(viewModel.tables, id: \.self) { table in
-                        if let selectTable = viewModel.selectTable, selectTable.id == table.id {
-                            seatView(selectTable)
-                        } else {
-                            seatView(table)
-                        }
+                        seatView(table)
                     }
                 }
                 PrimaryButton(Localizable.ok, type: .primaryFill) {
+                    if let selectTable = viewModel.selectTable {
+                        onBookingSeat(selectTable)
+                    }
                 }
                 .fullWidth()
                 .padding(.vertical, 10)
             }
-            .padding(.horizontal, 11)
         }
+        .padding(.horizontal, 11)
         .onAppear {
             viewModel.changeData()
         }
@@ -139,13 +139,13 @@ struct BookingSeatView: View {
     func seatView(_ item: TableModel) -> some View {
         
         return VStack(alignment: .center, spacing: 0) {
-            Text("Table")
+            Text(Localizable.table)
                 .font(FontFamily.Pretendard.medium.swiftUIFont(size: 24))
                 .foregroundStyle(item.status.textColor)
             Text("\(item.name)")
                 .font(FontFamily.Pretendard.bold.swiftUIFont(size: 43))
                 .foregroundStyle(item.status.textColor)
-            Text("(Seats: \(item.seats)")
+            Text("(\(Localizable.seats): \(item.seats))")
                 .font(FontFamily.Pretendard.regular.swiftUIFont(size: 14))
                 .foregroundStyle(item.status.textColor)
         }
@@ -157,11 +157,11 @@ struct BookingSeatView: View {
             RoundedRectangle(cornerRadius: 12)
                 .stroke(Asset.Colors.colorD0D0D0.swiftUIColor, lineWidth: 0.5)
         }.onTapGesture {
-            viewModel.selectTable = item
+            viewModel.toggleTableSelection(item)
         }
     }
 }
 
 #Preview {
-    BookingSeatView(onClose: {})
+    BookingSeatView(onBookingSeat: { _ in }, onClose: {})
 }

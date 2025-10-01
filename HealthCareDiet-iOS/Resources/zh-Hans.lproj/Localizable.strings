@@ -70,3 +70,10 @@
 "grilledDishes" = "烤菜";
 "sweetMarinatedGrilledBeef" = "甜腌烤牛肉";
 "grilledPorkBellyWithLeaves" = "烤五花肉配叶子";
+"cannotSelectDate" = "无法选择过去的日期。请选择今天或未来的日期。";
+"close" = "关闭";
+"reserved" = "预定";
+"available" = "可用";
+"selected" = "已选择";
+"table" = "桌子";
+"seats" = "座位";

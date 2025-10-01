@@ -76,6 +76,7 @@ internal enum Asset {
     internal static let colorFFFFFF = ColorAsset(name: "colorFFFFFF")
   }
   internal enum Icons {
+    internal static let icArrowBack = ImageAsset(name: "icArrowBack")
     internal static let icChecked = ImageAsset(name: "icChecked")
     internal static let icCheckedDisable = ImageAsset(name: "icCheckedDisable")
     internal static let icCheckedSmall = ImageAsset(name: "icCheckedSmall")

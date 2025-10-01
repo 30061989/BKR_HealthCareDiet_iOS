@@ -4,6 +4,7 @@
 //
 //  Created by brycen on 18/8/25.
 //
+import Foundation
 
 struct AppData {
     @Storage(key: "languageCode", defaultValue: AppLanguage.ko.langKey)
@@ -14,4 +15,10 @@ struct AppData {
     
     @Storage(key: "isAutoLogin", defaultValue: false)
     static var isAutoLogin: Bool?
+    
+    @Storage(key: "bookingTableIds", defaultValue: nil)
+    static var bookingTableIds: [Int]?
+    
+    @Storage(key: "reservationStartTime", defaultValue: nil)
+    static var reservationStartTime: Date?
 }

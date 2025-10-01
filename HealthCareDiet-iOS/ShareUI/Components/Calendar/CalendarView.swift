@@ -8,8 +8,7 @@
 import SwiftUI
 
 struct CalendarView: View {
-    
-    @State private var selectedDate = Date()
+    @State private var selectedDate: Date?
     @State private var currentMonth = Date()
     @State private var animationDirection: AnimationDirection = .none
     @State private var contentHeight: CGFloat = 0
@@ -24,7 +23,7 @@ struct CalendarView: View {
     init(onSelectedDateChanged: @escaping (Date) -> Void,
          onClose: @escaping () -> Void,
          selectedDate: Date? = nil) {
-        self.selectedDate = selectedDate ?? Date()
+        self.selectedDate = selectedDate
         self.onSelectedDateChanged = onSelectedDateChanged
         self.onClose = onClose
     }
@@ -88,11 +87,14 @@ struct CalendarView: View {
                     calendarWithAnimation
                     
                     PrimaryButton(Localizable.ok, type: .primaryFill) {
-                        onSelectedDateChanged(selectedDate)
+                        if let selectedDate = selectedDate {
+                            onSelectedDateChanged(selectedDate)
+                        }
                     }
                     .fullWidth()
                     .padding(.horizontal, 20)
                     .padding(.vertical, 21)
+                    .disabled(selectedDate == nil)
                 }
                 .background(Asset.Colors.colorFFFFFF.swiftUIColor)
                 .measureHeight()
@@ -217,10 +219,14 @@ struct CalendarView: View {
                         isCurrentMonth: calendar.isDate(date, equalTo: currentMonth, toGranularity: .month)
                     )
                     .onTapGesture {
-                        processMonth(current: currentMonth, next: date)
-                        let components = calendar.dateComponents([.year, .month, .day], from: date)
-                        let newDate = calendar.date(from: components) ?? date
-                        selectedDate = newDate
+                        if calendar.isEarlierDay(date, than: Date()) {
+                            showError()
+                        } else {
+                            processMonth(current: currentMonth, next: date)
+                            let components = calendar.dateComponents([.year, .month, .day], from: date)
+                            let newDate = calendar.date(from: components) ?? date
+                            selectedDate = newDate
+                        }
                     }
                 } else {
                     Rectangle()
@@ -230,6 +236,16 @@ struct CalendarView: View {
             }
         }
         .padding(.horizontal, 20)
+    }
+    
+    func showError() {
+        WindowManager.shared.showPopup(content: AlertDialog(
+            message: Localizable.cannotSelectDate,
+            titleButton: Localizable.close,
+            isPresented: .init(get: { return true }, set: { _ in
+                WindowManager.shared.hidePopup()
+            }))
+        )
     }
 }
 
@@ -255,7 +271,9 @@ extension CalendarView {
 
 // MARK: - Helper Methods
 extension CalendarView {
-    private func processMonth(current: Date, next: Date, _ hasAnimation: Bool = true) {
+    private func processMonth(current: Date, next: Date?, _ hasAnimation: Bool = true) {
+        guard let next = next else { return }
+        
         let currentYear = calendar.component(.year, from: current)
         let targetYear = calendar.component(.year, from: next)
      

@@ -28,7 +28,9 @@ extension Date {
         return calendar.date(from: components) ?? self
     }
     
-    func isSameDate (selectDate: Date) -> Bool {
+    func isSameDate (selectDate: Date?) -> Bool {
+        guard let selectDate = selectDate else { return false }
+        
         var calendar = Calendar.current
         calendar.timeZone = TimeZone.current
         let currentYear = calendar.component(.year, from: self)

@@ -70,3 +70,10 @@
 "grilledDishes" = "Grilled Dishes";
 "sweetMarinatedGrilledBeef." = "Sweet marinated grilled beef.";
 "grilledPorkBellyWithLeaves." = "Grilled pork belly with leaves.";
+"cannotSelectDate" = "Past dates cannot be selected. Please select today or a future date.";
+"close" = "Close";
+"reserved" = "Reserved";
+"available" = "Available";
+"selected" = "Selected";
+"table" = "Table";
+"seats" = "Seats";

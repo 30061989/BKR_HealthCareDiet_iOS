@@ -55,5 +55,16 @@ public extension Resolver {
         
         // WebviewModel
         register { WebViewModel() }.scope(.shared)
+        
+        // Booking
+        register { CreateBookingViewModel() }
+        register { BookingSeatViewModel()}
+        register { ConfirmBookingViewModel() }
+        
+        register { BookingRouter.shared }
+        register { BookingRouter.shared as BookingRouterProtocol }
+        
+        register { ConfirmBookingRouter(bookingRouter: Resolver.resolve()) as ConfirmBookingRouterProtocol  }
+        register { CreateBookingRouter(bookingRouter: Resolver.resolve()) as CreateBookingRouterProtocol  }
     }
 }

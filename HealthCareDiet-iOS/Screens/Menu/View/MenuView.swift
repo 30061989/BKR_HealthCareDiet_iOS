@@ -61,6 +61,7 @@ struct MenuView: View {
             listCategory
             orderView
         }
+        .background(Asset.Colors.colorFFFFFF.swiftUIColor)
     }
     
     var categoryView: some View {
@@ -83,10 +84,12 @@ struct MenuView: View {
     var listCategory: some View {
         List {
             ForEach(filteredCategories) { category in
-                Section(header: Text(category.name).font(.headline)) {
+                VStack(alignment: .leading) {
+                    Text(category.name)
+                        .font(FontFamily.Pretendard.semiBold.swiftUIFont(size: 20))
+                        .foregroundStyle(Asset.Colors.color8E8E8E.swiftUIColor)
                     ForEach(category.dishes) { dish in
-                        HStack {
-                            // Image
+                        HStack(alignment: .bottom) {
                             Image(dish.imageName)
                                 .resizable()
                                 .scaledToFill()
@@ -94,7 +97,6 @@ struct MenuView: View {
                                 .clipShape(RoundedRectangle(cornerRadius: 10))
                                 .padding(.trailing, 8)
                             
-                            // Title & Content
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(dish.name)
                                     .font(FontFamily.Pretendard.medium.swiftUIFont(size: 16))
@@ -111,10 +113,16 @@ struct MenuView: View {
                             QuantityControlView(cart: $cart, dish: dish)
                         }
                         .padding(.vertical, 4)
+                        Divider()
+                            .background(Asset.Colors.colorD0D0D0.swiftUIColor)
+                            .padding(.leading, 73)
+                            .hidden(category.dishes.last?.id == dish.id)
                     }
                 }
+                .listRowSeparator(.hidden)
             }
         }
+        .listStyle(.plain)
     }
     
     var orderView: some View {
@@ -135,7 +143,6 @@ struct MenuView: View {
                 PrimaryButton(isLoading: .constant(false), type: orderButtonStyle, action: {
                     if totalQuantity > 0 {
                         onOrder(cart)
-                        onClose()
                     }
                 }, label: {
                     Text(Localizable.order)
