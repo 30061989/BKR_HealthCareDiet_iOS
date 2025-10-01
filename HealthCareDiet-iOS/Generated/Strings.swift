@@ -12,6 +12,8 @@ import Foundation
 public enum Localizable {
   /// Access forbidden
   public static var accessForbidden: String { return Localizable.tr("Localizable", "accessForbidden", fallback: "Access forbidden") }
+  /// All
+  public static var all: String { return Localizable.tr("Localizable", "all", fallback: "All") }
   /// Are you sure to logout?
   public static var areYouSureToLogout: String { return Localizable.tr("Localizable", "areYouSureToLogout", fallback: "Are you sure to logout?") }
   /// Automatic login
@@ -20,6 +22,8 @@ public enum Localizable {
   public static var cancel: String { return Localizable.tr("Localizable", "cancel", fallback: "Cancel") }
   /// Characters
   public static var characters: String { return Localizable.tr("Localizable", "characters", fallback: "Characters") }
+  /// dish
+  public static var dish: String { return Localizable.tr("Localizable", "dish", fallback: "dish") }
   /// Easy Login
   public static var easyLogin: String { return Localizable.tr("Localizable", "easyLogin", fallback: "Easy Login") }
   /// Email
@@ -47,6 +51,10 @@ public enum Localizable {
   public static var findId: String { return Localizable.tr("Localizable", "findId", fallback: "Find ID") }
   /// Find Password
   public static var findPassword: String { return Localizable.tr("Localizable", "findPassword", fallback: "Find Password") }
+  /// Grilled Dishes
+  public static var grilledDishes: String { return Localizable.tr("Localizable", "grilledDishes", fallback: "Grilled Dishes") }
+  /// Grilled pork belly with leaves.
+  public static var grilledPorkBellyWithLeaves: String { return Localizable.tr("Localizable", "grilledPorkBellyWithLeaves.", fallback: "Grilled pork belly with leaves.") }
   /// Hello
   public static var hello: String { return Localizable.tr("Localizable", "hello", fallback: "Hello") }
   /// Home
@@ -65,10 +73,14 @@ public enum Localizable {
   public static var logOut: String { return Localizable.tr("Localizable", "logOut", fallback: "Logout") }
   /// Logout successful!
   public static var logoutSuccess: String { return Localizable.tr("Localizable", "logoutSuccess", fallback: "Logout successful!") }
+  /// Menu
+  public static var menu: String { return Localizable.tr("Localizable", "menu", fallback: "Menu") }
   /// No internet connection
   public static var noInternetConnection: String { return Localizable.tr("Localizable", "noInternetConnection", fallback: "No internet connection") }
   /// OK
   public static var ok: String { return Localizable.tr("Localizable", "ok", fallback: "OK") }
+  /// Order
+  public static var order: String { return Localizable.tr("Localizable", "order", fallback: "Order") }
   /// Password
   public static var password: String { return Localizable.tr("Localizable", "password", fallback: "Password") }
   /// Please confirm your ID or password.
@@ -85,6 +97,12 @@ public enum Localizable {
   public static var requestTimeOut: String { return Localizable.tr("Localizable", "requestTimeOut", fallback: "Request timeout") }
   /// Resource not found
   public static var resourceNotFound: String { return Localizable.tr("Localizable", "resourceNotFound", fallback: "Resource not found") }
+  /// Rice Dishes
+  public static var riceDishes: String { return Localizable.tr("Localizable", "riceDishes", fallback: "Rice Dishes") }
+  /// Rice mixed with vegetables, meat, and gochujang chili sauce.
+  public static var riceMixedWithVegetables: String { return Localizable.tr("Localizable", "riceMixedWithVegetables", fallback: "Rice mixed with vegetables, meat, and gochujang chili sauce.") }
+  /// Seaweed rice rolls with meat and vegetables.
+  public static var seaweedRiceRollsWithMeat: String { return Localizable.tr("Localizable", "seaweedRiceRollsWithMeat", fallback: "Seaweed rice rolls with meat and vegetables.") }
   /// Select usage time
   public static var selectUsageTime: String { return Localizable.tr("Localizable", "selectUsageTime", fallback: "Select usage time") }
   /// Server error
@@ -93,10 +111,22 @@ public enum Localizable {
   public static var signIn: String { return Localizable.tr("Localizable", "signIn", fallback: "Sign In") }
   /// Sign Up
   public static var signUp: String { return Localizable.tr("Localizable", "signUp", fallback: "Sign Up") }
+  /// Soup & Stews
+  public static var soupStews: String { return Localizable.tr("Localizable", "soup&Stews", fallback: "Soup & Stews") }
+  /// Soups & Stews
+  public static var soupsStews: String { return Localizable.tr("Localizable", "soups&Stews", fallback: "Soups & Stews") }
+  /// Spicy kimchi soup with tofu and meat.
+  public static var spicyKimchiSoupWithTofuAndMeat: String { return Localizable.tr("Localizable", "spicyKimchiSoupWithTofuAndMeat.", fallback: "Spicy kimchi soup with tofu and meat.") }
   /// Success
   public static var success: String { return Localizable.tr("Localizable", "success", fallback: "Success") }
+  /// Sweet marinated grilled beef.
+  public static var sweetMarinatedGrilledBeef: String { return Localizable.tr("Localizable", "sweetMarinatedGrilledBeef.", fallback: "Sweet marinated grilled beef.") }
   /// Time of Operation
   public static var timeOfOperation: String { return Localizable.tr("Localizable", "timeOfOperation", fallback: "Time of Operation") }
+  /// Total number of dishes
+  public static var totalNumberOfDishes: String { return Localizable.tr("Localizable", "totalNumberOfDishes", fallback: "Total number of dishes") }
+  /// Traditional bean paste soup.
+  public static var traditionalBeanPasteSoup: String { return Localizable.tr("Localizable", "traditionalBeanPasteSoup.", fallback: "Traditional bean paste soup.") }
   /// Unauthorized access
   public static var unauthorizedAccess: String { return Localizable.tr("Localizable", "unauthorizedAccess", fallback: "Unauthorized access") }
   /// UserName

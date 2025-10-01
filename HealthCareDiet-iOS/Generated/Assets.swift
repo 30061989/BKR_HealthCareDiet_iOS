@@ -85,7 +85,9 @@ internal enum Asset {
     internal static let icKakao = ImageAsset(name: "icKakao")
     internal static let icLoading = ImageAsset(name: "icLoading")
     internal static let icLoadingBlack = ImageAsset(name: "icLoadingBlack")
+    internal static let icMinus = ImageAsset(name: "icMinus")
     internal static let icNaver = ImageAsset(name: "icNaver")
+    internal static let icPlus = ImageAsset(name: "icPlus")
     internal static let icRadioDefault = ImageAsset(name: "icRadioDefault")
     internal static let icRadioDefaultDisable = ImageAsset(name: "icRadioDefaultDisable")
     internal static let icRadioSelect = ImageAsset(name: "icRadioSelect")
@@ -100,6 +102,14 @@ internal enum Asset {
     internal static let icUnCheckSmallDisable = ImageAsset(name: "icUnCheckSmallDisable")
   }
   internal enum Images {
+    internal enum Booking {
+      internal static let imgBimbap = ImageAsset(name: "imgBimbap")
+      internal static let imgBulgogi = ImageAsset(name: "imgBulgogi")
+      internal static let imgDoenjangGuk = ImageAsset(name: "imgDoenjangGuk")
+      internal static let imgKimbap = ImageAsset(name: "imgKimbap")
+      internal static let imgKimchiJiigae = ImageAsset(name: "imgKimchiJiigae")
+      internal static let imgSamgyeopsal = ImageAsset(name: "imgSamgyeopsal")
+    }
     internal static let imgLogo = ImageAsset(name: "imgLogo")
     internal static let imgSplash = ImageAsset(name: "imgSplash")
   }
